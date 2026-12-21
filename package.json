@@ -1,0 +1,23 @@
+{
+  "name": "mineflayer-arrow-dodge",
+  "version": "1.0.0",
+  "description": "Mineflayer plugin that predicts incoming arrows and automatically dodges them",
+  "main": "index.js",
+  "author": "ra1nyxin",
+  "license": "MIT",
+  "files": ["index.js"],
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": ["mineflayer", "mineflayer-plugin", "minecraft", "bot", "arrow", "dodge", "pvp"],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ra1nyxin/mineflayer-arrow-dodge.git"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "peerDependencies": {
+    "mineflayer": "^4.20.0"
+  }
+}
